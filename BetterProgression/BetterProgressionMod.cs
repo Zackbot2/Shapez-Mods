@@ -35,7 +35,7 @@ namespace BetterProgression
         {
             Logger = logger;
 
-            Logger.Info?.Log($"[{MOD_NAME}] Initializing BetterProgression...");
+            Logger.Info?.Log($"[{MOD_NAME}] Initializing...");
 
             _scenarioDataHandler = new();
             DataHandlers.AddDataHandler(_scenarioDataHandler);

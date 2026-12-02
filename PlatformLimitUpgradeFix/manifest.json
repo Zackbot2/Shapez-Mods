@@ -1,0 +1,19 @@
+{
+  "Version": "0.0.1",
+  "Author": "Zackbot",
+  "Description": "Platform Limit Upgrade Fix",
+  "AffectsSaveGames": false,
+  "DisablesAchievements": false,
+  "GameVersionSupportRange": "~1.2",
+  "Conflicts": [],
+  "Assemblies": [
+    "PlatformLimitUpgradeFix.dll"
+  ],
+  "Dependencies": [
+    {
+      "ModId": "steam:3542611357",
+      "ModTitle": "Shapez Shifter",
+      "Version": "^1.1.0"
+    }
+  ]
+}

@@ -49,6 +49,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScenarioTools", "ScenarioTo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BiggerCameraZoomOut", "BiggerCameraZoomOut\BiggerCameraZoomOut.csproj", "{008399DC-5996-4867-B0A5-0E15D9E33796}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlatformLimitUpgradeFix", "PlatformLimitUpgradeFix\PlatformLimitUpgradeFix.csproj", "{FB877332-8AD7-4968-889D-BF172DD193EC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -95,6 +97,10 @@ Global
 		{008399DC-5996-4867-B0A5-0E15D9E33796}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{008399DC-5996-4867-B0A5-0E15D9E33796}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{008399DC-5996-4867-B0A5-0E15D9E33796}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB877332-8AD7-4968-889D-BF172DD193EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB877332-8AD7-4968-889D-BF172DD193EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB877332-8AD7-4968-889D-BF172DD193EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB877332-8AD7-4968-889D-BF172DD193EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
