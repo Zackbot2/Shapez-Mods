@@ -93,7 +93,7 @@ namespace BiggerCameraZoomOut
 
                     if (!cursor.TryGotoNext(MoveType.Before, x => x.MatchLdcI4(1000)) || cursor.Next == null)
                     {
-                        AbortInitialization("Failed to hook ProcessPanelsForCollapsing");
+                        AbortInitialization("Failed to hook CreateMapSubDrawers");
                         return;
                     }
 
@@ -101,13 +101,15 @@ namespace BiggerCameraZoomOut
 
                     if (!cursor.TryGotoNext(MoveType.Before, x => x.MatchLdcR4(35000f)) || cursor.Next == null)
                     {
-                        AbortInitialization("Failed to hook ProcessPanelsForCollapsing");
+                        AbortInitialization("Failed to hook CreateMapSubDrawers");
                         return;
                     }
 
                     cursor.Next.Operand = MAX_RENDER_DISTANCE;
                 }
             );
+
+
 
             Logger?.Info?.Log($"[{MOD_NAME}] Mod initialized successfully!");
         }
