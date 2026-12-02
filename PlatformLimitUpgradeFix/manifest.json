@@ -1,7 +1,7 @@
 {
-  "Version": "0.0.1",
+  "Version": "1.0.0",
   "Author": "Zackbot",
-  "Description": "Platform Limit Upgrade Fix",
+  "Description": "Fixes a bug where the platform limit linear upgrade doesn't respect your configured platform point multiplier.",
   "AffectsSaveGames": false,
   "DisablesAchievements": false,
   "GameVersionSupportRange": "~1.2",
