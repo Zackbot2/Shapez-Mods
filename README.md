@@ -6,9 +6,7 @@ All of the mods in this repository are open source and free to use. Most of them
 ## Beginner's Guide
 I fully intend this repository to be used by newer mod developers learning how to do certain things! As a general guide for where to start, Better Immediate Stop is my simplest mod, though Signal Copy is a close second. Both are pretty different in terms of functionality, so you may benefit from taking a look at both.
 
-My flagship mod is currently Unlimited Wait Stop. It's my biggest and most well-documented and maintained mod containing rewirers and hooks, a mod dependency, module injection, the list goes on. I do my best to keep that mod specifically as well documented as possible.
-
-If you're looking for a mod that adds a building/platform to the game, then that's what Hybrid Stop is about. It adds a new train stop with a custom model and modules, using the Shapez Shifter pipeline.
+My flagship mod is currently Unlimited Wait Stop. It's my biggest and most well-documented and maintained mod containing rewirers and hooks, a mod dependency, module injection, the list goes on. I do my best to keep that mod specifically as well documented as possible. If you're looking for a mod that adds a building/platform to the game, then that's what Hybrid Stop is about. It adds a new train stop with a custom model and modules, using the Shapez Shifter pipeline and my TrainsLib mod. Speaking of, TrainsLib and ScenarioTools are my two library mods. TrainsLib is focused on trains, while ScenarioTools makes it much easier for mods to modify existing scenarios. 
 
 Legally, all of my mods are licensed under the [MIT License](https://opensource.org/license/mit/). This means you can use them in your own mods as long as you give credit. Basically, don't yoink my code, but you're encouraged to sift through it and learn from it.
 ## Building
