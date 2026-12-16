@@ -1,10 +1,10 @@
 {
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Author": "Zackbot",
   "Description": "Fixes a bug where the platform limit linear upgrade doesn't respect your configured platform point multiplier.",
   "AffectsSaveGames": false,
   "DisablesAchievements": false,
-  "GameVersionSupportRange": "~1.2",
+  "GameVersionSupportRange": ">=1.2.0 <1.4.0",
   "Conflicts": [],
   "Assemblies": [
     "PlatformLimitUpgradeFix.dll"

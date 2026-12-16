@@ -8,5 +8,5 @@
 	"title"				"Render My Fluid Package Signals"
 	"changenote"		"[b]Mod version $VERSION[/b]
 
-Added MonoMod.RuntimeDetour as a dependency"
+Update to game version 1.3."
 }

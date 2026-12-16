@@ -26,8 +26,11 @@ namespace HybridStop
 
         public bool ShouldTrainStop(TrainId trainId, TrainSimulationData trainSimulationData)
         {
-            // stop like a wait stop
-            return TrainCouldExchange(trainId, trainSimulationData);
+            // stop like an immediate stop if there are packages to immediately exchange
+            if (CanTrainExchangeImmediately(trainId, trainSimulationData)) return true;
+            
+            // stop like a wait stop if there aren't any completed exchanges and the train could exchange eventually.
+            return TrainCouldExchange(trainId, trainSimulationData) && !TrainHasCompleteExchanges(trainId, trainSimulationData);
         }
 
         public bool ShouldTrainLeave(TrainId trainId, TrainSimulationData trainSimulationData)

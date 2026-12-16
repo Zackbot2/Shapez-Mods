@@ -4,7 +4,7 @@
   "Description": "Allows you to zoom out further.",
   "AffectsSaveGames": false,
   "DisablesAchievements": false,
-  "GameVersionSupportRange": "~1.2",
+  "GameVersionSupportRange": ">=1.2.0 <1.4.0",
   "Conflicts": [],
   "Assemblies": [
     "BiggerCameraZoomOut.dll"

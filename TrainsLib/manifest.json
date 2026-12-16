@@ -1,10 +1,10 @@
 {
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Author": "Zackbot",
   "Description": "A library for everything to do with trains.",
   "AffectsSaveGames": false,
   "DisablesAchievements": false,
-  "GameVersionSupportRange": "~1.2",
+  "GameVersionSupportRange": ">=1.2.0 <1.4.0",
   "Conflicts": [],
   "Assemblies": [
     "TrainsLib.dll"

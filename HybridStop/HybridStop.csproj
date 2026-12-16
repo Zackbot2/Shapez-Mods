@@ -73,6 +73,7 @@
 		</Reference>
 		<Reference Include="TrainsLib">
 			<HintPath>$(SPZ2_WORKSHOP_MOD_PATH)\3790179506\TrainsLib.dll</HintPath>
+			<!--<HintPath>$(SPZ2_PERSISTENT)\mods\TrainsLib\TrainsLib.dll</HintPath>-->
 			<Private>false</Private>
 		</Reference>
 

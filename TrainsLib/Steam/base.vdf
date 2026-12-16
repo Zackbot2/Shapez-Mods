@@ -8,5 +8,5 @@
 	"title"				"TrainsLib"
 	"changenote"		"[b]Mod version $VERSION[/b]
 
-Fixed a crash when a modded stop's definition can't be found during scenario loading."
+Update to game version 1.3."
 }

@@ -1,10 +1,10 @@
 {
-  "Version": "1.1.1",
+  "Version": "1.1.2",
   "Author": "Zackbot",
   "Description": "Modifies the vanilla scenarios to provide a more rounded experience with things like improved blueprint shapes, balanced operator levels, and more. Does NOT make the game easier!",
   "AffectsSaveGames": false,
   "DisablesAchievements": false,
-  "GameVersionSupportRange": "~1.2",
+  "GameVersionSupportRange": ">=1.2.0 <1.4.0",
   "Conflicts": [],
   "Assemblies": [
     "BetterProgression.dll"

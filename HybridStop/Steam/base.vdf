@@ -8,5 +8,6 @@
 	"title"				"Hybrid Train Stop"
 	"changenote"		"[b]Mod version $VERSION[/b]
 
-Updated the manifest to include MonoMod.RuntimeDetour. Meant to include this in the last version, oops."
+- Fixed a bug where trains could slow down and get ready to stop at a hybrid stop, but end up passing right by.
+- Update to game version 1.3."
 }
